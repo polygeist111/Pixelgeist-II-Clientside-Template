@@ -27,10 +27,3 @@ All files and directories at this level are tracked by version control and not t
 - README.md
     - 
     This file!
-
----
----
-### Thalia TODO:
-- clean instance.cfg
-- ensure it downloads with mods listed but disabled
-- figure out wtf is goin on in flame dir

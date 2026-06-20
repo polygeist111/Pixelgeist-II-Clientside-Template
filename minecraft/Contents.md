@@ -92,6 +92,10 @@
     -  
     **Clientside, Personalized**
     Stores configurations and saved recipies for EMI item viewer mod
+- icon.png
+    -  
+    **Clientside, Personalized**
+    Unsure, may determine instance icon?
 - imgui.ini
     -  
     **Clientside, Personalized**
