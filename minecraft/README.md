@@ -31,6 +31,10 @@
     -  
     **Clientside, Personalized**
     Stores the LOD information for all chunks you've visited, for rendering by Distant Horizons
+- downloads
+    - 
+    **Clientside, Personalized**
+    Honestly? not a clue
 - kubejs 
     -  
     **Clientside, Standardized, Tracked**

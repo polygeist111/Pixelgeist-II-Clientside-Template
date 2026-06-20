@@ -6,7 +6,6 @@ minecraft/imgui.ini
 minecraft/emi.json
 minecraft/.qmenu_opened.marker
 
-minecraft/mods/*.jar
 minecraft/logs/
 minecraft/local/
 minecraft/Distant_Horizons_server_data/
