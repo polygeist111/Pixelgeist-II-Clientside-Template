@@ -1,0 +1,17 @@
+filename = 'mcwregionsunexplored-1.20.1-1.5.jar'
+name = "Macaw's Fences - BOP"
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'mcwregionsunexplored-1.20.1-1.5'
+
+[download]
+hash = '456c16132a79979ec7a17f5b0dd67149047fbc0e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7464303
+project-id = 605641

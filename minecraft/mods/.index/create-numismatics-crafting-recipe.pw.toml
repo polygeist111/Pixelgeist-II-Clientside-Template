@@ -1,0 +1,16 @@
+filename = 'create_numismatics_crafts-1.0.0-forge-1.20.1.jar'
+name = 'Create: Numismatics Crafting Recipe'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5473a41ce2b17ac360f880bbf341f57998ee3a6b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5371294
+project-id = 1024772

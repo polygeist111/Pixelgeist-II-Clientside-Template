@@ -1,0 +1,17 @@
+filename = 'worldborder-1.21.1-4.8.jar'
+name = 'World Border'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21', '1.21.1', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-4.8-fabric+forge+neo'
+
+[download]
+hash = '4547bdf3455de820edbfdcfb4da33934f4cfc1b2816032bcd7f21e95c6fe0d1057efd9a3517297cd855de210769dfe2a269f9295b6e83e920e33edae260aeda4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/nN96GjON/versions/4uL5QRQH/worldborder-1.21.1-4.8.jar'
+
+[update.modrinth]
+mod-id = 'nN96GjON'
+version = '4uL5QRQH'

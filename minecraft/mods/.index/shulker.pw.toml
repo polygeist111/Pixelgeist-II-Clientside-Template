@@ -1,0 +1,16 @@
+filename = 'shulkerplus-mc1.20.1-v1.0.7-forge.jar'
+name = 'Shulker+'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'ebe3a96a64e6b6008180e27f008ffc80a03b2477'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4755820
+project-id = 911786

@@ -1,0 +1,17 @@
+filename = 'CarbonConfig-Neoforge-1.21-2.0.2.jar'
+name = 'Carbon Config Library'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'CarbonConfig-Neoforge-1.21-2.0.2'
+
+[download]
+hash = 'b24622e274256f6804d4b98eceb8f717f6941233'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8018138
+project-id = 898104

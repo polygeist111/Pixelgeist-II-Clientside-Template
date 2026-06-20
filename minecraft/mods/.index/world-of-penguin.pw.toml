@@ -1,0 +1,16 @@
+filename = 'world_of_penguins-1.0.0-forge-1.20.1.jar'
+name = 'World of Penguins'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f15eeff428bb30e4aeccb525ce898704f14fa8dc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5857022
+project-id = 608298
