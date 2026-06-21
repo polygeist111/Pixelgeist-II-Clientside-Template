@@ -1,17 +1,21 @@
-filename = 'railways-0.2.0-beta.2+neoforge-mc1.21.1.jar'
-name = "Steam 'n' Rails Neoforge"
-side = 'both'
+filename = 'railways-0.3.0-alpha.2+neoforge-mc1.21.1.jar'
+name = "Create: Steam 'n' Rails 1.21.1"
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1', '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.2.0-beta.2+neoforge-mc1.21.1'
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '0.3.0-alpha.2+neoforge-mc1.21.1'
 
 [download]
-hash = 'e5ee20903fed9894a5d7d197fd0c1c8aabc3ff024f13e24a71777257ec20b2703ee2a7c1e091bd88f0878f3821afb6e08e0094d74208e3bd74d244d0401e4095'
+hash = 'bd00864569e163767e36f9afc76e755a0715f4d38a4cffc87b6cf24b3862df26a7ef60fc5ddeaec9bd6c72dbec68815ca5c69c45bf7f9b197ac9cae45773f84c'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/L3Jv0QZI/versions/dZa50kut/railways-0.2.0-beta.2%2Bneoforge-mc1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/L3Jv0QZI/versions/xtIfPFWg/railways-0.3.0-alpha.2%2Bneoforge-mc1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'L3Jv0QZI'
-version = 'dZa50kut'
+version = 'xtIfPFWg'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

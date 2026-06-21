@@ -1,16 +1,29 @@
-filename = 'dynamicvillage-v0.4-1.20.1.jar'
+filename = 'dynamicvillage-v0.5.1-1.21.1.jar'
 name = 'Create: Dynamic Village'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20.1' ]
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Dynamic Village v0.5.1-1.21.1'
 
 [download]
-hash = '50286eccc1f5ace423fe3e334f2f33cd73892101'
+hash = '98fc2adc502c0f34ee29cba48c1e733b88c94b1c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 5565479
+file-id = 8252993
 project-id = 919759
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '310111'
+type = 'OPTIONAL'
