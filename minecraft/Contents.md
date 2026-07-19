@@ -18,7 +18,7 @@
 - config
     -  
     **Clientside, Personalized**
-    Settings and configurations for all mods, as running in your immediate current instance. I highly recommend making desired settings changes in defaultconfigs instead (change there then delete equivalent file here), so it persists between worlds and across updates.
+    Settings and configurations for all mods, as running in your immediate current instance. I highly recommend making desired settings changes in `defaultconfigs` instead (change there then delete equivalent file here), so it persists between worlds and across updates.
 - crash-reports
     -  
     **Clientside, Personalized**
@@ -83,6 +83,10 @@
     -  
     **Clientside, Personalized**
     Stores all shader packs. **If you want to use a shaderpack, include the file here**
+- texturepacks
+    -  
+    **Clientside, Personalized**
+    Prism makes this, I'm unsure why it exists. Put texture packs in the `resourcepacks` directory 
 ## Files
 - .qmenu_opened.marker
     -  

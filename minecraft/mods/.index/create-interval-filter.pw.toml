@@ -1,0 +1,18 @@
+filename = 'createintervalfilter-1.0.0+mc-1.21.1-neoforge.jar'
+name = 'Create: Interval Filter'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0+mc1.21.1'
+
+[download]
+hash = '67203309d9e0dd6843993a13cfc8469c8b108761481ab6bb34bda212031cafc2e56c9666caa04aaca9930f72314cdfb4d63cc234ab2083cfa18dfedd512cc7a5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CRZZ4kPb/versions/MliWshR9/createintervalfilter-1.0.0%2Bmc-1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'CRZZ4kPb'
+version = 'MliWshR9'
