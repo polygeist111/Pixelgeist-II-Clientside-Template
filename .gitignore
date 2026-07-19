@@ -3,9 +3,12 @@ minecraft/usernamecache.json
 minecraft/rhino.local.properties
 minecraft/options.txt
 minecraft/imgui.ini
-minecraft/emi.json
 minecraft/.qmenu_opened.marker
+minecraft/ponders_watched.json 
+minecraft/command_history.txt
+minecraft/mods/Chunk_Pregenerator*
 
+minecraft/saves/
 minecraft/logs/
 minecraft/local/
 minecraft/Distant_Horizons_server_data/
@@ -15,3 +18,12 @@ minecraft/.mixin.out/
 minecraft/.cache/
 minecraft/moddata/
 minecraft/.sable/
+minecraft/pregen/
+minecraft/dump/
+minecraft/coremods/
+minecraft/downloads/
+minecraft/screenshots/
+
+# below needs to be force-added
+!minecraft/config/almostunified/
+!minecraft/config/jei/blacklist.json
